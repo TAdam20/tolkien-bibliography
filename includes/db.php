@@ -3,7 +3,7 @@
 $host = 'localhost';
 $db_name = 'tolkien_bibliography';
 $username = 'tolkien_user';
-$password = 'admin123';
+$password = 'SAJAT_JELSZO';
 
 try {
     $dsn = "mysql:host=$host;dbname=$db_name;charset=utf8mb4";

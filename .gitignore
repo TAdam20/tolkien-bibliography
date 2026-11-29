@@ -1,0 +1,15 @@
+# IDE / szerkesztők
+.vscode/
+.idea/
+
+# Operációs rendszer által létrehozott fájlok
+.DS_Store
+Thumbs.db
+
+# Helyi konfigurációs / érzékeny fájlok
+.env
+.env.*
+
+# Ideiglenes fájlok
+*.tmp
+*.log
