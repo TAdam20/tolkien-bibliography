@@ -46,7 +46,6 @@ A webalkalmazás külső PHP framework alkalmazása nélkül készült.
 ## Projekt felépítése
 
 tolkien-bibliography/
-│
 ├── admin/
 │   ├── add_book.php
 │   ├── dashboard.php
