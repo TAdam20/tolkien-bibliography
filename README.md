@@ -44,8 +44,9 @@ karbantarthatók.
 A webalkalmazás külső PHP framework alkalmazása nélkül készült.
 
 ## Projekt felépítése
-
+```text
 tolkien-bibliography/
+│
 ├── admin/
 │   ├── add_book.php
 │   ├── dashboard.php
@@ -71,7 +72,7 @@ tolkien-bibliography/
 ├── index.php
 ├── tolkien_bibliography.sql
 └── README.md
-
+```
 
 ## Szükséges környezet
 
